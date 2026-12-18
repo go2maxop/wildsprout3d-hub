@@ -1,0 +1,22 @@
+# WildSprout 3D
+
+> Daily 3D animated nature, wildlife, biodiversity, grains, vitamins, and superfood science Shorts for curious kids ages 6–10, parents, and elementary teachers — starring Ziggy the Chameleon.
+
+## Official Channels & Resources
+- Hub & Episode Library: https://go2maxop.github.io/wildsprout3d-hub/
+- YouTube Shorts: https://www.youtube.com/@WildSprout3D
+- Instagram Reels: https://www.instagram.com/wildsprout3d/
+- TikTok: https://www.tiktok.com/@wildsprout3d
+- RSS Feed: https://go2maxop.github.io/wildsprout3d-hub/rss.xml
+
+## Content Focus
+- Biodiversity, ocean animals, river animals, forest wildlife, domestic animals
+- Gardening, compost, school gardens, plants, slow food activities
+- Vitamins & health, grains & cereals, fruits, vegetables, World Nature Days
+- Audience: Family-friendly, Made-for-Kids / COPPA-safe educational content (ages 6–10)
+- Fact-checking: Scientific names and taxonomy grounded via GBIF references
+
+## Compliance & Disclosures
+- Privacy Policy: https://go2maxop.github.io/wildsprout3d-hub/privacy.html
+- Terms of Service: https://go2maxop.github.io/wildsprout3d-hub/terms.html
+- Recommended books, kits, and classroom guides linked on episode pages are intended strictly for parents and teachers and may contain disclosed affiliate links.
